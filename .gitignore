@@ -129,9 +129,13 @@ google-services.json
 !**/ios/**/default.pbxuser
 !**/ios/**/default.perspectivev3
 !/packages/flutter_tools/test/data/dart_dependencies_test/**/.packages
-!/dev/ci/**/Gemfile.locknotes.md
+!/dev/ci/**/Gemfile.lock
+notes.md
 What_to_Build.md
 # Ignore Draw.io auto-save/backup files
 .*.drawio.bkp
 # Some editors prepend ".$" to Draw.io backups
 .$*.drawio.bkp
+
+# Large demo recordings (keep locally, host externally)
+*.mp4
